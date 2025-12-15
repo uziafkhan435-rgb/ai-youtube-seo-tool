@@ -45,58 +45,9 @@ async function generateAI(){
     alert('Free version me limited access hai');
   }
 
-  document.getElementById('result').innerText = 'AI generate kar raha hai...';
-
-  // DEMO BACKEND (TEMPORARY MOCK)
-  // REAL AI ke liye yahan Render/Vercel backend ka URL aayega
-  const res = await fetch('https://example.com/api/generate',{
-    method:'POST',
-    headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({topic})
-  });
-
-  const data = await res.json();
-  document.getElementById('result').innerText = data.result || 'Error';
-}
-
-function buyPro(){
-  alert('Razorpay integration yahan kaam karega');
-}
-</script></body>
-</html>
-<!DOCTYPE html>
-<html>
-<head>
-<title>Privacy Policy</title>
-</head>
-<body>
-<h2>Privacy Policy</h2>
-<p>This website does not collect personal data.</p>
-<p>AI responses are generated automatically.</p>
-<p>Ads may be shown via Google AdSense.</p>
-<p>Payments are processed via Razorpay.</p>
-</body>
-</html>
-package com.ai.youtubeseotool.app;
-
+  
 import android.os.Bundle;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import androidx.appcompat.app.AppCompatActivity;
-
-public class MainActivity extends AppCompatActivity {
-
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
-
-        WebView webView = findViewById(R.id.webview);
-        WebSettings settings = webView.getSettings();
-        settings.setJavaScriptEnabled(true);
-
-        webView.setWebViewClient(new WebViewClient());
-
-        // 👉 YAHAN APNI WEBSITE LINK DAALEIN
-        webView.loadUrl("https://YOUR-WEBSITE-URL");
