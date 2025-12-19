@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI YouTube SEO Tool</title>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>AI YouTube SEO Tool</header>
+
+<div class="container">
+  <div class="box">
+    <h2>🎯 Video Topic Likhiye</h2>
+    <textarea id="topic" placeholder="Jaise: Paneer Tikka Recipe ya SEO Tips"></textarea>
+    <button onclick="generateSEO()">Generate SEO Data</button>
+    
+    <div id="results" class="output" style="display:none; margin-top:20px;">
+        <h3>Generated SEO Data:</h3>
+        <p><strong>🔥 Viral Titles:</strong></p>
+        <div id="titleOutput" style="color:#00ff00; margin-bottom:10px;"></div>
+        <p><strong>#️⃣ Hashtags:</strong></p>
+        <div id="hashtagOutput" style="color:#00ff00; margin-bottom:10px;"></div>
+        <p><strong>🏷️ Tags:</strong></p>
+        <div id="tagOutput" style="color:#00ff00;"></div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>💎 Pro Plan – ₹199</h3>
+    <p>Unlimited AI generation, No Ads</p>
+    <button onclick="buyPro()">Upgrade to PRO</button>
+  </div>
+</div>
+
+<footer>
+  © 2025 AI YouTube SEO Tool | <a href="privacy.html">Privacy Policy</a>
+</footer>
+
+<script>
+function generateSEO() {
+    const topic = document.getElementById('topic').value.trim();
+    if (!topic) { alert("Kripya topic likhiye!"); return; }
+
+    [span_2](start_span)[span_3](start_span)// SEO Logic from Sevt .Cat[span_2](end_span)[span_3](end_span)
+    const capitalize = (str) => str.charAt(0).toUpperCase() + str.slice(1);
+    const formattedTopic = topic.split(' ').map(w => capitalize(w)).join(' ');
+    
+    const titles = [
+        `🔥 How to Make ${formattedTopic} PERFECTLY!`,
+        `Stop Doing ${formattedTopic} WRONG! (Viral Secrets)`,
+        `${formattedTopic} Tutorial: Ultimate Guide 2025`
+    ];
+    
+    const cleanTag = topic.replace(/\s+/g, '').toLowerCase();
+    const hashtags = `#${cleanTag} #viral${cleanTag} #trending #youtube`;
+    const tags = `${topic}, best ${topic}, how to, ${topic} tips`;
+
+    document.getElementById('titleOutput').innerText = titles.join('\n\n');
+    document.getElementById('hashtagOutput').innerText = hashtags;
+    document.getElementById('tagOutput').innerText = tags;
+    document.getElementById('results').style.display = 'block';
+}
+
+function buyPro(){
+    alert('Razorpay Checkout Opening...');
+    // Yahan apni Razorpay Key dalein
+}
+</script>
+</body>
+</html>
